@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>La tienda: ruled menu board</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;overflow-x:clip}
+a{color:#1f3fa6}a:hover{color:#142b75}
+a:focus-visible{outline:3px solid #1f3fa6;outline-offset:3px}
+h1,h2,h3{overflow-wrap:break-word;min-width:0;text-wrap:balance}
+a:active{transform:translateY(1px)}
+</style>
+</helmet>
+<div style="font-family: Karla, system-ui, sans-serif; color: #2a2520; background: #d6ccb8; font-size: 17px; line-height: 1.5">
+
+  <header style="padding: 0 5%">
+    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px; padding: 18px 0; border-bottom: 2px solid #1f1b17">
+      <a href="#top" style="display: flex; align-items: center; gap: 12px; flex: 1; min-width: 240px; text-decoration: none; color: #1f1b17">
+        <img src="/_blob/7c341183c60fff0b14a3eba52be4277f" alt="" style="width: 54px; height: 54px">
+        <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 22px; text-transform: uppercase; line-height: 1.05">Mi Rinconcito<br>Colombiano</span>
+      </a>
+      <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-weight: 600">
+        <a href="#tablero" style="color: #1f1b17; text-decoration: none">The board</a>
+        <a href="#horario" style="color: #1f1b17; text-decoration: none">Hours</a>
+        <a href="#visita" style="color: #1f1b17; text-decoration: none">Visit</a>
+      </nav>
+      <a href="https://www.mirinconcitocolombianowa.com/mi-rinconcito-colombiano/" style="background: #1f3fa6; color: #f4efe4; text-decoration: none; font-weight: 700; text-transform: uppercase; padding: 13px 22px">Order online</a>
+    </div>
+  </header>
+
+  <section id="top" style="padding: 36px 5% 88px">
+    <div style="max-width: 1180px; margin: 0 auto; border: 3px solid #1f1b17">
+      <div style="display: flex; flex-wrap: wrap">
+        <div style="flex: 1 1 520px; min-width: 0; padding: 44px 40px 40px; border-right: 3px solid #1f1b17; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
+          <h1 style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 82px; line-height: .98; text-transform: uppercase; margin: 0; color: #1f1b17">Abuelita’s menu,<br>priced on the board.</h1>
+          <div>
+            <p style="font-size: 21px; margin: 0 0 26px; max-width: 26em">Arepas, empanadas and canastas, cooked by family in Pullman.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px">
+              <a href="https://www.mirinconcitocolombianowa.com/mi-rinconcito-colombiano/" style="background: #b8341c; color: #fff; text-decoration: none; font-weight: 700; text-transform: uppercase; padding: 16px 26px">Order pickup or delivery</a>
+              <a href="#tablero" style="border: 3px solid #1f1b17; color: #1f1b17; text-decoration: none; font-weight: 700; text-transform: uppercase; padding: 13px 22px">See the board</a>
+            </div>
+          </div>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; min-height: 420px; position: relative">
+          <img src="/_blob/328991a13bcda2a8d59e234faf364cb0" alt="Plantain canastas with shredded meat, corn and guacamole" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+        </div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); border-top: 3px solid #1f1b17">
+        <div style="padding: 18px 22px; border-right: 3px solid #1f1b17">
+          <span style="display: block; font-weight: 600; font-size: 15px; color: #504a42">Open</span>
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">Tue to Sun</span>
+        </div>
+        <div style="padding: 18px 22px; border-right: 3px solid #1f1b17; background: #f2c230">
+          <span style="display: block; font-weight: 600; font-size: 15px">Late kitchen</span>
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">Fri and Sat to 2 am</span>
+        </div>
+        <div style="padding: 18px 22px">
+          <span style="display: block; font-weight: 600; font-size: 15px; color: #504a42">Find us</span>
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">405 SE Bishop Blvd #3</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tablero" style="padding: 0 5% 96px">
+    <div style="max-width: 1180px; margin: 0 auto">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 40px; margin-bottom: 18px">
+        <h2 style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 60px; line-height: 1; text-transform: uppercase; margin: 0; color: #1f1b17">The board</h2>
+        <a href="https://www.mirinconcitocolombianowa.com/mi-rinconcito-colombiano/" style="font-weight: 700">Everything else on the full menu</a>
+      </div>
+      <div style="border-top: 3px solid #1f1b17">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding: 18px 0; border-bottom: 1px solid #8e8572">
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 34px; width: 56px; color: #1f3fa6">01</span>
+          <img src="/_blob/328991a13bcda2a8d59e234faf364cb0" alt="Canasta with chicken" style="width: 150px; height: 110px; object-fit: cover; display: block; border: 2px solid #1f1b17">
+          <div style="flex: 1 1 300px; min-width: 0">
+            <h3 style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 30px; text-transform: uppercase; margin: 0; color: #1f1b17">Canasta with chicken</h3>
+            <p style="margin: 0">Crispy plantain baskets, filled.</p>
+          </div>
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 44px; font-variant-numeric: tabular-nums; color: #1f1b17">18.75</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding: 18px 0; border-bottom: 1px solid #8e8572">
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 34px; width: 56px; color: #1f3fa6">02</span>
+          <div data-picture-slot style="width: 150px; height: 110px; background: #e4dccc; border: 2px solid #1f1b17; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; color: #504a42; box-sizing: border-box">Arepa photo</div>
+          <div style="flex: 1 1 300px; min-width: 0">
+            <h3 style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 30px; text-transform: uppercase; margin: 0; color: #1f1b17">Pork belly arepa</h3>
+            <p style="margin: 0">[Short description]</p>
+          </div>
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 44px; font-variant-numeric: tabular-nums; color: #1f1b17">17.50</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding: 18px 0; border-bottom: 1px solid #8e8572">
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 34px; width: 56px; color: #1f3fa6">03</span>
+          <div data-picture-slot style="width: 150px; height: 110px; background: #e4dccc; border: 2px solid #1f1b17; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; color: #504a42; box-sizing: border-box">Empanada photo</div>
+          <div style="flex: 1 1 300px; min-width: 0">
+            <h3 style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 30px; text-transform: uppercase; margin: 0; color: #1f1b17">Beef empanada</h3>
+            <p style="margin: 0">Rice, ground beef, egg.</p>
+          </div>
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 44px; font-variant-numeric: tabular-nums; color: #1f1b17">9.20</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding: 18px 0; border-bottom: 3px solid #1f1b17">
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 34px; width: 56px; color: #1f3fa6">04</span>
+          <img src="/_blob/9a8c42af391316cf1f0259a1dba68e9d" alt="Loaded fries with sausage, shredded meat and corn" style="width: 150px; height: 110px; object-fit: cover; display: block; border: 2px solid #1f1b17">
+          <div style="flex: 1 1 300px; min-width: 0">
+            <h3 style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 30px; text-transform: uppercase; margin: 0; color: #1f1b17">[Dish name]</h3>
+            <p style="margin: 0">Fries, sausage, shredded meat, corn, pink sauce.</p>
+          </div>
+          <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 44px; color: #1f1b17">[0.00]</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="horario" style="background: #1f3fa6; color: #f4efe4; padding: 88px 5%">
+    <div style="max-width: 1180px; margin: 0 auto">
+      <h2 style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 60px; line-height: 1; text-transform: uppercase; margin: 0 0 32px">The timetable</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); border: 3px solid #f4efe4">
+        <div style="padding: 20px 16px; border-right: 3px solid #f4efe4; border-bottom: 3px solid #f4efe4; opacity: .85"><span style="display: block; font-weight: 600; font-size: 15px">Monday</span><span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px; text-transform: uppercase">Closed</span></div>
+        <div style="padding: 20px 16px; border-right: 3px solid #f4efe4; border-bottom: 3px solid #f4efe4"><span style="display: block; font-weight: 600; font-size: 15px">Tuesday</span><span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px">11 to 9</span></div>
+        <div style="padding: 20px 16px; border-right: 3px solid #f4efe4; border-bottom: 3px solid #f4efe4"><span style="display: block; font-weight: 600; font-size: 15px">Wednesday</span><span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px">11 to 9</span></div>
+        <div style="padding: 20px 16px; border-right: 3px solid #f4efe4; border-bottom: 3px solid #f4efe4"><span style="display: block; font-weight: 600; font-size: 15px">Thursday</span><span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px">11 to 9</span></div>
+        <div style="padding: 20px 16px; border-right: 3px solid #f4efe4; border-bottom: 3px solid #f4efe4; background: #f2c230; color: #1f1b17"><span style="display: block; font-weight: 600; font-size: 15px">Friday</span><span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px">11 to 2 AM</span></div>
+        <div style="padding: 20px 16px; border-right: 3px solid #f4efe4; border-bottom: 3px solid #f4efe4; background: #f2c230; color: #1f1b17"><span style="display: block; font-weight: 600; font-size: 15px">Saturday</span><span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px">11 to 2 AM</span></div>
+        <div style="padding: 20px 16px; border-bottom: 3px solid #f4efe4"><span style="display: block; font-weight: 600; font-size: 15px">Sunday</span><span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px">11 to 9</span></div>
+      </div>
+      <p style="margin: 18px 0 0; font-size: 16px">Opening at 11 am, closing at 9 pm unless marked.</p>
+    </div>
+  </section>
+
+  <section style="padding: 96px 5%">
+    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; border: 3px solid #1f1b17">
+      <img src="/_blob/6f15172b098f5a26d0e10218d4e0fa93" alt="Sancocho with rice, avocado and chicken" style="flex: 1 1 380px; min-width: 0; width: 100%; aspect-ratio: 1; max-width: 500px; object-fit: cover; display: block; border-right: 3px solid #1f1b17">
+      <div style="flex: 1 1 420px; min-width: 0; padding: 44px 40px; display: flex; flex-direction: column; justify-content: center; background: #e4dccc">
+        <h2 style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 48px; line-height: 1.02; text-transform: uppercase; margin: 0 0 20px; color: #1f1b17">Who runs the tienda</h2>
+        <p style="font-size: 19px; margin: 0 0 16px">[Abuelita’s story: where she cooked before, what she brought from Colombia, and how the restaurant started.]</p>
+        <p style="font-size: 19px; margin: 0">[The family who works the counter with her.]</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="visita" style="padding: 0 5% 96px">
+    <div style="max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); border: 3px solid #1f1b17">
+      <div style="padding: 28px; border-right: 3px solid #1f1b17">
+        <span style="display: block; font-weight: 600; font-size: 15px; color: #504a42; margin-bottom: 6px">Address</span>
+        <p style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px; text-transform: uppercase; margin: 0 0 14px; line-height: 1.15">405 SE Bishop Blvd #3, Pullman, WA 99163</p>
+        <a href="https://maps.google.com/?q=405+SE+Bishop+Blvd+%233+Pullman+WA" style="font-weight: 700">Directions</a>
+      </div>
+      <div style="padding: 28px; border-right: 3px solid #1f1b17">
+        <span style="display: block; font-weight: 600; font-size: 15px; color: #504a42; margin-bottom: 6px">Phone</span>
+        <a href="tel:+12016055777" style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 32px; color: #1f1b17; text-decoration: none">(201) 605-5777</a>
+      </div>
+      <div style="padding: 28px; background: #b8341c; display: flex; flex-direction: column; gap: 14px; align-items: start; justify-content: center">
+        <span style="font-weight: 700; font-size: 15px; color: #fff">Skip the line</span>
+        <a href="https://www.mirinconcitocolombianowa.com/mi-rinconcito-colombiano/" style="background: #1f1b17; color: #f4efe4; text-decoration: none; font-weight: 700; text-transform: uppercase; padding: 14px 22px">Order online</a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="padding: 0 5% 40px">
+    <div style="max-width: 1180px; margin: 0 auto; border-top: 2px solid #1f1b17; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 18px 40px; align-items: center; justify-content: space-between">
+      <span style="font-family: Jost, Futura, sans-serif; font-weight: 700; font-size: 24px; text-transform: uppercase; color: #1f1b17">Hungry? Abuelita got you!</span>
+      <nav aria-label="Social" style="display: flex; gap: 26px; font-weight: 700"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></nav>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3050}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

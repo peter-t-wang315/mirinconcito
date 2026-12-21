@@ -1,25 +1,54 @@
 @import "tailwindcss";
 
-/* Placeholder palette inspired by the Colombian flag. Replace once branding is settled. */
-:root {
-  --background: #fffdf7;
-  --foreground: #1c1917;
-  --brand-yellow: #fcd116;
-  --brand-blue: #003893;
-  --brand-red: #ce1126;
+/* Paraíso palette (design/mockups-v2/boards/Paraiso.dc.html). */
+@theme inline {
+  --color-cream: #ecead6;
+  --color-ink: #2f2f2f;
+  --color-chile: #d0202a;
+  --color-sun: #f5c400;
+  --color-blue: #3b5fb0;
+  --color-paper: #fdfbf0;
+  --color-blush: #fde9dc;
+  --color-stone: #9d9b8c;
+  --font-sans: var(--font-jost);
+  --font-display: var(--font-big-shoulders);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-brand-yellow: var(--brand-yellow);
-  --color-brand-blue: var(--brand-blue);
-  --color-brand-red: var(--brand-red);
-  --font-sans: var(--font-geist-sans);
+html {
+  overflow-x: clip;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), system-ui, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-jost), "Futura", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-chile);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+/* Die-cut sticker look: white outline plus a soft offset shadow. */
+.sticker {
+  filter: drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff)
+    drop-shadow(0 -2px 0 #fff) drop-shadow(3px 5px 0 rgb(40 30 20 / 0.18));
+}
+
+/* Set by the inline script in layout.tsx when motion is allowed, so the hero
+   stays hidden until GSAP plays its entrance (src/components/motion.tsx). */
+.motion-pending [data-hero-line],
+.motion-pending [data-hero-fade],
+.motion-pending [data-sticker],
+.motion-pending [data-hero-photo] {
+  visibility: hidden;
 }

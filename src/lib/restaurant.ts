@@ -5,6 +5,7 @@
 export const restaurant = {
   name: "Mi Rinconcito Colombiano",
   tagline: "Authentic Colombian restaurant in Pullman, WA",
+  slogan: "Hungry? Abuelita got you!",
   description:
     "Traditional arepas, empanadas, beans, grilled chicken, fried plantains, and classic Colombian drinks.",
   address: {
@@ -13,6 +14,7 @@ export const restaurant = {
     state: "WA",
     zip: "99163",
   },
+  mapsUrl: "https://maps.google.com/?q=405+SE+Bishop+Blvd+%233+Pullman+WA",
   phone: {
     display: "(201) 605-5777",
     tel: "+12016055777",
@@ -35,12 +37,35 @@ export const restaurant = {
 export type MenuItem = {
   name: string;
   description?: string;
-  price: number;
+  // TODO: prices missing for some dishes; get them from the owner.
+  price?: number;
+  image?: { src: string; alt: string };
 };
 
-// TODO: full menu. Only these "Popular Items" are visible on the current ordering page.
+// TODO: full menu. Only the first three prices are visible on the current ordering page.
 export const popularItems: MenuItem[] = [
-  { name: "Beef Empanada", description: "Rice, ground beef, egg.", price: 9.2 },
-  { name: "Pork Belly Arepa", price: 17.5 },
-  { name: "Canasta with Chicken", price: 18.75 },
+  {
+    name: "Canasta with chicken",
+    price: 18.75,
+    image: {
+      src: "/images/canastas.jpg",
+      alt: "Plantain canastas piled with shredded meat and guacamole",
+    },
+  },
+  {
+    name: "Salchipapa loaded fries",
+    image: {
+      src: "/images/salchipapa.jpg",
+      alt: "Loaded fries with sausage, shredded meat, corn and pink sauce",
+    },
+  },
+  {
+    name: "Patacones",
+    image: {
+      src: "/images/patacones.jpg",
+      alt: "Patacones with shredded chicken and guacamole",
+    },
+  },
+  { name: "Pork belly arepa", price: 17.5 },
+  { name: "Beef empanada", description: "Rice, ground beef, egg.", price: 9.2 },
 ];
